@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+level_adaptive_qa_data/
+smolm2-level-adaptive-lora-adapter/
+flan-t5-level-adaptive-lora-adapter/
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+.env
